@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Test output
+TestResults/
+*.trx
+
+# Local database files
+*.db
+*.db-shm
+*.db-wal
+
+# IDE state
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS noise
+.DS_Store
+Thumbs.db
